@@ -2,7 +2,7 @@ The BullFrog binary distribution includes the following third party software:
 
 | Software                                                                         | License                                                     |
 | -------------------------------------------------------------------------------- | ----------------------------------------------------------- |
-| [Glowroot](https://github.com/glowroot/glowroot)                               | [MIT](http://opensource.org/licenses/Apache-2.0)                   |
+| [Glowroot](https://github.com/glowroot/glowroot)                               | [Apache 2.0](http://opensource.org/licenses/Apache-2.0)                   |
 | [AngularJS](https://github.com/angular/angular.js)                               | [MIT](http://opensource.org/licenses/MIT)                   |
 | [AngularUI Bootstrap](https://github.com/angular-ui/bootstrap)                   | [MIT](http://opensource.org/licenses/MIT)                   |
 | [AngularUI UI.CodeMirror](https://github.com/angular-ui/ui-codemirror)           | [MIT](http://opensource.org/licenses/MIT)                   |
