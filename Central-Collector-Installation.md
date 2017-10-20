@@ -4,7 +4,7 @@
 * [Central collector installation](#central-collector-installation)
   * [Option 1: Running as a standalone executable jar](#option-1-running-as-a-standalone-executable-jar)
 * [Agent installation](#agent-installation)
-* [Advanced Configuration] (#advanced-configuration)
+* [Advanced Configuration](#advanced-configuration)
 
 ## Requirements
 
