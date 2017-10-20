@@ -55,3 +55,6 @@ where
 * `collector.address` must be set to `hostname:port`, where `hostname` is the hostname (or IP address) of the central collector, and `port` is the central collector's `grpc.port` (as configured in the central collector's `glowroot-central.properties`).
 5. Restart the application
 
+## Advanced configuration
+
+BullFrog is built on top of [Glowroot](https://github.com/glowroot/glowroot), as such all of the functionality available on Glowroot is available in BullFrog. Refer to [Glowroot's Central Collector Installation Wiki](https://github.com/glowroot/glowroot/wiki/Central-Collector-Installation).
