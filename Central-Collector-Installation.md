@@ -31,13 +31,14 @@ The central collector will listen for HTTP/2 connections from agents on port 818
 
 ## Agent installation
 
-1. Download and unzip [glowroot-0.9.26-dist.zip](https://github.com/glowroot/glowroot/releases/download/v0.9.26/glowroot-0.9.26-dist.zip)
-
-2. Add `-javaagent:path/to/glowroot.jar` to your JVM args [[where are my application server's JVM args?](https://github.com/glowroot/glowroot/wiki/Where-are-my-application-server's-JVM-args%3F)]
-
-3. Check that the user account that runs the JVM has write access to the glowroot folder
-
-4. Create a file named `glowroot.properties` in the agent directory (the same directory where `glowroot.jar` resides):
+1. Download and unzip [bullfrog-0.0.1-dist.zip](...)
+2. Create a directory named **bullfrog** in your $ARTIFACTORY_HOME and copy the bullfrog jar into it
+    * Make sure the bullfrog directory and all files in it are owned by the user running Artifactory
+3. Add `-javaagent:/full/path/to/bullfrog.jar` to your JVM args
+    * For a manual installation, modify JAVA_OPTIONS in $ARTIFACTORY_HOME/bin/artifactory.default.
+    * For a service installation, modify JAVA_OPTIONS  in $ARTIFACTORY_HOME/etc/default
+    * For an RPM or Debian installation, modify JAVA_OPTIONS in /etc/opt/jfrog/artifactory/default
+4. Create a file named `glowroot.properties` in the agent directory (the same directory where `bullfrog.jar` resides):
 
 ```
 agent.id=
@@ -52,5 +53,5 @@ where
 * `agent.rollup.id` can be used to roll up data across multiple agents (e.g. across a cluster). It can be set to any text (except cannot contain the '/' character, which is reserved for multi-level rollups). This is also the display name for the rolled up data in the central UI. The display name for the rolled up data (e.g. cluster) can be modified later in the central UI if needed, without modifying the `agent.rollup.id` which is used for storing and querying the roll up data.
 
 * `collector.address` must be set to `hostname:port`, where `hostname` is the hostname (or IP address) of the central collector, and `port` is the central collector's `grpc.port` (as configured in the central collector's `glowroot-central.properties`).
-
+5. Restart the application
 
