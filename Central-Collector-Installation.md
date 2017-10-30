@@ -13,7 +13,7 @@
 
 ## Central collector installation
 
-You can install the central collector as either a standalone executable jar file, or as a war file deployed in your favorite servlet container
+You can install the central collector as either a standalone executable jar file, or as a war file deployed in your favorite servlet container (see [Advanced Configuration](#advanced-configuration) for the latter)
 
 ### Option 1: Running as a standalone executable jar
 
