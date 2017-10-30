@@ -19,4 +19,4 @@
 
 * By default, the BullFrog UI binds to `127.0.0.1` and is only accessible from localhost. If you wish to access the BullFrog UI from remote machines, change the bind address to `0.0.0.0` under BullFrog UI > Configuration > Web. Alternatively, the bind address can be changed directly in `admin.json` (in the same directory as `bullfrog.jar`) after that file is created on first startup.
 * The port that the BullFrog UI listens on can be configured under BullFrog UI > Configuration > Web. Alternatively, the port can be changed directly in `admin.json` (in the same directory as `bullfrog.jar`) after this file is created on first startup.
-* Authentication for the Glowroot UI can be configured under BullFrog UI > Configuration > Users/Roles
+* Authentication for the BullFrog UI can be configured under BullFrog UI > Configuration > Users/Roles
