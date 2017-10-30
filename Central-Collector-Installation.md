@@ -38,7 +38,7 @@ The central collector will listen for HTTP/2 connections from agents on port 818
     * For a manual installation, modify JAVA_OPTIONS in $ARTIFACTORY_HOME/bin/artifactory.default.
     * For a service installation, modify JAVA_OPTIONS  in $ARTIFACTORY_HOME/etc/default
     * For an RPM or Debian installation, modify JAVA_OPTIONS in /etc/opt/jfrog/artifactory/default
-4. Create a file named `glowroot.properties` in the agent directory (the same directory where `bullfrog.jar` resides):
+4. Create a file named `bullfrog.properties` in the agent directory (the same directory where `bullfrog.jar` resides):
 
 ```
 agent.id=
