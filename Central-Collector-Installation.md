@@ -3,6 +3,7 @@
 * [Requirements](#requirements)
 * [Central collector installation](#central-collector-installation)
   * [Option 1: Running as a standalone executable jar](#option-1-running-as-a-standalone-executable-jar)
+  * [Option 2: Running with Docker compose](#option-2-running-with-docker-compose)
 * [Agent installation](#agent-installation)
 * [Advanced Configuration](#advanced-configuration)
 
@@ -29,7 +30,7 @@ The central UI will be available at [http://localhost:4000](http://localhost:400
 
 The central collector will listen for HTTP/2 connections from agents on port 8181 by default (this port is configurable in `bullfrog-central.properties`)
 
-### Option 2: Use docker-compose
+### Option 2: Use Running with Docker Compose
 
 You can use docker-compose to spin up both Cassandra and the BullFrog central collector
 
