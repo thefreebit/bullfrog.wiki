@@ -35,7 +35,7 @@ The central collector will listen for HTTP/2 connections from agents on port 818
 You can use docker-compose to spin up both Cassandra and the BullFrog central collector
 
 1. Clone the [Bullfrog-Docker project](https://github.com/thefreebit/bullfrog-docker)
-2. Go into the `docker-compose directory`
+2. Go into the `docker-compose` directory
 3. Run `docker-compose up -d` 
 
 For more advanced docker options, see the [Project README](https://github.com/thefreebit/bullfrog-docker/tree/master/docker-compose).
