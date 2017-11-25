@@ -17,7 +17,7 @@ You can install the central collector as either a standalone executable jar file
 
 ### Option 1: Running as a standalone executable jar
 
-1. Download and unzip [bullfrog-central-0.0.1-dist.zip](https://bintray.com/thefreebit-org/projects/download_file?file_path=thefreebit%2Fbullfrog-central%2F0.0.1%2Fbullfrog-central-0.0.1.zip)
+1. Download and unzip [bullfrog-central-0.0.1-dist.zip](https://bintray.com/thefreebit-org/projects/download_file?file_path=thefreebit%2Fbullfrog-central%2F0.0.1%2Fbullfrog-central-0.0.1.zip) (or use the Docker image[https://hub.docker.com/r/thefreebit/bullfrog-central/])
 
 2. Configure the Cassandra connection in `bullfrog-central/bullfrog-central.properties`
 
@@ -28,6 +28,16 @@ You can install the central collector as either a standalone executable jar file
 The central UI will be available at [http://localhost:4000](http://localhost:4000).  This port is configurable under BullFrog UI > Configuration > Web
 
 The central collector will listen for HTTP/2 connections from agents on port 8181 by default (this port is configurable in `bullfrog-central.properties`)
+
+### Option 2: Use docker-compose
+
+You can use docker-compose to spin up both Cassandra and the BullFrog central collector
+
+1. Clone the [Bullfrog-Docker project](https://github.com/thefreebit/bullfrog-docker)
+2. Go into the `docker-compose directory`
+3. Run `docker-compose up -d` 
+
+For more advanced docker options, see the [Project README](https://github.com/thefreebit/bullfrog-docker/tree/master/docker-compose).
 
 ## Agent installation
 
