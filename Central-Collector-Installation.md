@@ -18,7 +18,7 @@ You can install the central collector as either a standalone executable jar file
 
 ### Option 1: Running as a standalone executable jar
 
-1. Download and unzip [bullfrog-central-0.0.1-dist.zip](https://bintray.com/thefreebit-org/projects/download_file?file_path=thefreebit%2Fbullfrog-central%2F0.0.1%2Fbullfrog-central-0.0.1.zip) (or use the Docker image[https://hub.docker.com/r/thefreebit/bullfrog-central/])
+1. Download and unzip [bullfrog-central-0.0.2-dist.zip](https://bintray.com/thefreebit-org/projects/download_file?file_path=thefreebit%2Fbullfrog-central%2F0.0.2%2Fbullfrog-central-0.0.2.zip) (or use the Docker image[https://hub.docker.com/r/thefreebit/bullfrog-central/])
 
 2. Configure the Cassandra connection in `bullfrog-central/bullfrog-central.properties`
 
