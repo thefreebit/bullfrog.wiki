@@ -42,7 +42,7 @@ For more advanced docker options, see the [Project README](https://github.com/th
 
 ## Agent installation
 
-1. Download and unzip [bullfrog-0.0.1-dist.zip](https://bintray.com/thefreebit-org/projects/download_file?file_path=thefreebit%2Fbullfrog%2F0.0.1%2Fbullfrog-0.0.1.zip)
+1. Download and unzip [bullfrog-0.0.2-dist.zip](https://bintray.com/thefreebit-org/projects/download_file?file_path=thefreebit%2Fbullfrog%2F0.0.2%2Fbullfrog-0.0.2.zip)
 2. Create a directory named **bullfrog** in your $ARTIFACTORY_HOME and copy the bullfrog jar into it
     * Make sure the bullfrog directory and all files in it are owned by the user running Artifactory
 3. Add `-javaagent:/full/path/to/bullfrog.jar` to your JVM args
